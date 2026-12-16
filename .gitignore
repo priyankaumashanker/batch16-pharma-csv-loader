@@ -5,3 +5,4 @@ data/archive/*
 data/rejected/*
 __pycache__/
 *.pyc
+data/incoming/
