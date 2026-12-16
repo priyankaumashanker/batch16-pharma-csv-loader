@@ -1,7 +1,0 @@
-config/settings.ini
-.env
-logs/*.log
-data/archive/*
-data/rejected/*
-__pycache__/
-*.pyc
